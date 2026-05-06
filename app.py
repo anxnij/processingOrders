@@ -26,10 +26,10 @@ def get_public_config_path() -> str:
 def load_public_config() -> dict:
     default_config = {
         "HOST": "",
-        "PORT": 5432,
+        "PORT": 1111,
         "DBNAME": "",
-        "SMTP_HOST": "smtp.yandex.ru",
-        "SMTP_PORT": 465
+        "SMTP_HOST": "",
+        "SMTP_PORT": 111
     }
 
     path = get_public_config_path()
